@@ -52,6 +52,18 @@ LOCATION:NORWEGIAN JEWEL - BAHAMAS
 URL:https://www.bkfc.com/events/bkfsea-bruise-cruise
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BKFC FIGHT NIGHT PALM DESERT
+DTSTART;TZID=America/New_York:20270205T210000
+DTEND;TZID=America/New_York:20270206T010000
+UID:bkfc-fight-night-palm-desert@bkfc-calendar
+DESCRIPTION:Start Times:\n  ET: 9:00 PM EST\n  CT: 8:00 PM CST\n  MT: 7:00
+  PM MST\n  PT: 6:00 PM PST\n\nHow to Watch: BKFC+ -- https://watch.bkfc.co
+ m/\nEvent Info: https://www.bkfc.com/events/bkfc-fight-night-palm-desert\n
+ \nSource: https://www.bkfc.com
+LOCATION:ACRIURE ARENA - PALM DESERT\, CA
+URL:https://www.bkfc.com/events/bkfc-fight-night-palm-desert
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:BKFC 99 SHEFFIELD BONNER vs FRANCO
 DTSTART;TZID=America/New_York:20270213T140000
 DTEND;TZID=America/New_York:20270213T180000
