@@ -4,30 +4,6 @@ PRODID:-//BKFC Events Scraper//EN
 X-WR-CALNAME:BKFC Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:BKFC FIGHT NIGHT HERSHEY PAGUE vs RICHMAN
-DTSTART;TZID=America/New_York:20261204T200000
-DTEND;TZID=America/New_York:20261205T000000
-UID:bkfc-fight-night-hershey@bkfc-calendar
-DESCRIPTION:Start Times:\n  ET: 8:00 PM EST\n  CT: 7:00 PM CST\n  MT: 6:00
-  PM MST\n  PT: 5:00 PM PST\n\nHow to Watch: BKFC+ -- https://watch.bkfc.co
- m/\nEvent Info: https://www.bkfc.com/events/bkfc-fight-night-hershey\n\nSo
- urce: https://www.bkfc.com
-LOCATION:GIANT CENTER - HERSHEY\, PA
-URL:https://www.bkfc.com/events/bkfc-fight-night-hershey
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BKFC FIGHT NIGHT MYRTLE BEACH RICHARDSON vs OXENDINE
-DTSTART;TZID=America/New_York:20261120T210000
-DTEND;TZID=America/New_York:20261121T010000
-UID:bkfc-fight-night-myrtle-beach@bkfc-calendar
-DESCRIPTION:Start Times:\n  ET: 9:00 PM EST\n  CT: 8:00 PM CST\n  MT: 7:00
-  PM MST\n  PT: 6:00 PM PST\n\nHow to Watch: BKFC+ -- https://watch.bkfc.co
- m/\nEvent Info: https://www.bkfc.com/events/bkfc-fight-night-myrtle-beach\
- n\nSource: https://www.bkfc.com
-LOCATION:MYRTLE BEACH SPORTS CENTER - MYRTLE BEACH\, SC
-URL:https://www.bkfc.com/events/bkfc-fight-night-myrtle-beach
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BKFC 97 HOLLYWOOD HENRY vs COLLARD
 DTSTART;TZID=America/New_York:20261211T190000
 DTEND;TZID=America/New_York:20261211T230000
@@ -38,6 +14,18 @@ DESCRIPTION:Start Times:\n  ET: 7:00 PM EST\n  CT: 6:00 PM CST\n  MT: 5:00
  tps://www.bkfc.com
 LOCATION:HARD ROCK LIVE - HOLLYWOOD\, FL
 URL:https://www.bkfc.com/events/bkfc-hollywood-3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BKFC FIGHT NIGHT HERSHEY PAGUE vs RICHMAN
+DTSTART;TZID=America/New_York:20261204T200000
+DTEND;TZID=America/New_York:20261205T000000
+UID:bkfc-fight-night-hershey@bkfc-calendar
+DESCRIPTION:Start Times:\n  ET: 8:00 PM EST\n  CT: 7:00 PM CST\n  MT: 6:00
+  PM MST\n  PT: 5:00 PM PST\n\nHow to Watch: BKFC+ -- https://watch.bkfc.co
+ m/\nEvent Info: https://www.bkfc.com/events/bkfc-fight-night-hershey\n\nSo
+ urce: https://www.bkfc.com
+LOCATION:GIANT CENTER - HERSHEY\, PA
+URL:https://www.bkfc.com/events/bkfc-fight-night-hershey
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BKFSEA BRUISE CRUISE STEWART vs DURAN
@@ -52,7 +40,7 @@ LOCATION:NORWEGIAN JEWEL - BAHAMAS
 URL:https://www.bkfc.com/events/bkfsea-bruise-cruise
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BKFC FIGHT NIGHT PALM DESERT
+SUMMARY:BKFC FIGHT NIGHT PALM DESERT KURDANOV vs PERALTA
 DTSTART;TZID=America/New_York:20270205T210000
 DTEND;TZID=America/New_York:20270206T010000
 UID:bkfc-fight-night-palm-desert@bkfc-calendar
@@ -74,5 +62,17 @@ DESCRIPTION:Start Times:\n  ET: 2:00 PM EST\n  CT: 1:00 PM CST\n  MT: 12:0
  franco\n\nSource: https://www.bkfc.com
 LOCATION:UTILITA ARENA - SHEFFIELD\, UK
 URL:https://www.bkfc.com/events/bkfc-99-sheffield-bonner-vs-franco
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:KNUCKLEMANIA VII
+DTSTART;TZID=America/New_York:20270227T190000
+DTEND;TZID=America/New_York:20270227T230000
+UID:knucklemania-vii@bkfc-calendar
+DESCRIPTION:Start Times:\n  ET: 7:00 PM EST\n  CT: 6:00 PM CST\n  MT: 5:00
+  PM MST\n  PT: 4:00 PM PST\n\nHow to Watch: BKFC+ -- https://watch.bkfc.co
+ m/\nEvent Info: https://www.bkfc.com/events/knucklemania-vii\n\nSource: ht
+ tps://www.bkfc.com
+LOCATION:Miami\, FL
+URL:https://www.bkfc.com/events/knucklemania-vii
 END:VEVENT
 END:VCALENDAR
