@@ -4,30 +4,6 @@ PRODID:-//BKFC Events Scraper//EN
 X-WR-CALNAME:BKFC Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:BKFSEA BRUISE CRUISE STEWART vs DURAN
-DTSTART;TZID=America/New_York:20270123T210000
-DTEND;TZID=America/New_York:20270124T010000
-UID:bkfsea-bruise-cruise@bkfc-calendar
-DESCRIPTION:Start Times:\n  ET: 9:00 PM EST\n  CT: 8:00 PM CST\n  MT: 7:00
-  PM MST\n  PT: 6:00 PM PST\n\nHow to Watch: BKFC+ -- https://watch.bkfc.co
- m/\nEvent Info: https://www.bkfc.com/events/bkfsea-bruise-cruise\n\nSource
- : https://www.bkfc.com
-LOCATION:NORWEGIAN JEWEL - BAHAMAS
-URL:https://www.bkfc.com/events/bkfsea-bruise-cruise
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BKFC 97 HOLLYWOOD HENRY vs COLLARD
-DTSTART;TZID=America/New_York:20261211T190000
-DTEND;TZID=America/New_York:20261211T230000
-UID:bkfc-hollywood-3@bkfc-calendar
-DESCRIPTION:Start Times:\n  ET: 7:00 PM EST\n  CT: 6:00 PM CST\n  MT: 5:00
-  PM MST\n  PT: 4:00 PM PST\n\nHow to Watch: BKFC+ -- https://watch.bkfc.co
- m/\nEvent Info: https://www.bkfc.com/events/bkfc-hollywood-3\n\nSource: ht
- tps://www.bkfc.com
-LOCATION:HARD ROCK LIVE - HOLLYWOOD\, FL
-URL:https://www.bkfc.com/events/bkfc-hollywood-3
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:BKFC FIGHT NIGHT PALM DESERT KURDANOV vs PERALTA
 DTSTART;TZID=America/New_York:20270205T210000
 DTEND;TZID=America/New_York:20270206T010000
@@ -38,6 +14,18 @@ DESCRIPTION:Start Times:\n  ET: 9:00 PM EST\n  CT: 8:00 PM CST\n  MT: 7:00
  \nSource: https://www.bkfc.com
 LOCATION:ACRIURE ARENA - PALM DESERT\, CA
 URL:https://www.bkfc.com/events/bkfc-fight-night-palm-desert
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BKFSEA BRUISE CRUISE STEWART vs DURAN
+DTSTART;TZID=America/New_York:20270123T210000
+DTEND;TZID=America/New_York:20270124T010000
+UID:bkfsea-bruise-cruise@bkfc-calendar
+DESCRIPTION:Start Times:\n  ET: 9:00 PM EST\n  CT: 8:00 PM CST\n  MT: 7:00
+  PM MST\n  PT: 6:00 PM PST\n\nHow to Watch: BKFC+ -- https://watch.bkfc.co
+ m/\nEvent Info: https://www.bkfc.com/events/bkfsea-bruise-cruise\n\nSource
+ : https://www.bkfc.com
+LOCATION:NORWEGIAN JEWEL - BAHAMAS
+URL:https://www.bkfc.com/events/bkfsea-bruise-cruise
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BKFC 99 SHEFFIELD BONNER vs FRANCO
@@ -52,7 +40,7 @@ LOCATION:UTILITA ARENA - SHEFFIELD\, UK
 URL:https://www.bkfc.com/events/bkfc-99-sheffield-bonner-vs-franco
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:KNUCKLEMANIA VII
+SUMMARY:BKFC KNUCKLEMANIA VII
 DTSTART;TZID=America/New_York:20270227T190000
 DTEND;TZID=America/New_York:20270227T230000
 UID:knucklemania-vii@bkfc-calendar
@@ -62,5 +50,17 @@ DESCRIPTION:Start Times:\n  ET: 7:00 PM EST\n  CT: 6:00 PM CST\n  MT: 5:00
  tps://www.bkfc.com
 LOCATION:KASEYA CENTER - MIAMI\, FL
 URL:https://www.bkfc.com/events/knucklemania-vii
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BKFC 100
+DTSTART;TZID=America/New_York:20270320T190000
+DTEND;TZID=America/New_York:20270320T230000
+UID:bkfc-100@bkfc-calendar
+DESCRIPTION:Start Times:\n  ET: 7:00 PM EDT\n  CT: 6:00 PM CDT\n  MT: 5:00
+  PM MDT\n  PT: 4:00 PM PDT\n\nHow to Watch: BKFC+ -- https://watch.bkfc.co
+ m/\nEvent Info: https://www.bkfc.com/events/bkfc-100\n\nSource: https://ww
+ w.bkfc.com
+LOCATION:XFINITY MOBILE ARENA - PHILLY\, PA
+URL:https://www.bkfc.com/events/bkfc-100
 END:VEVENT
 END:VCALENDAR
