@@ -16,7 +16,7 @@ LOCATION:ACRIURE ARENA - PALM DESERT\, CA
 URL:https://www.bkfc.com/events/bkfc-fight-night-palm-desert
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BKFSEA BRUISE CRUISE STEWART vs DURAN
+SUMMARY:BKFC 98 AT SEA STEWART vs DURAN
 DTSTART;TZID=America/New_York:20270123T210000
 DTEND;TZID=America/New_York:20270124T010000
 UID:bkfsea-bruise-cruise@bkfc-calendar
@@ -62,5 +62,17 @@ DESCRIPTION:Start Times:\n  ET: 7:00 PM EDT\n  CT: 6:00 PM CDT\n  MT: 5:00
  w.bkfc.com
 LOCATION:XFINITY MOBILE ARENA - PHILLY\, PA
 URL:https://www.bkfc.com/events/bkfc-100
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BKFC ITALY
+DTSTART;TZID=America/New_York:20270508T140000
+DTEND;TZID=America/New_York:20270508T180000
+UID:bkfc-italy@bkfc-calendar
+DESCRIPTION:Start Times:\n  ET: 2:00 PM EDT\n  CT: 1:00 PM CDT\n  MT: 12:0
+ 0 PM MDT\n  PT: 11:00 AM PDT\n\nHow to Watch: BKFC+ -- https://watch.bkfc.
+ com/\nEvent Info: https://www.bkfc.com/events/bkfc-italy\n\nSource: https:
+ //www.bkfc.com
+LOCATION:UNIPOL DOME - MILAN\, ITALY
+URL:https://www.bkfc.com/events/bkfc-italy
 END:VEVENT
 END:VCALENDAR
