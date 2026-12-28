@@ -29,13 +29,13 @@ URL:https://www.bkfc.com/events/bkfsea-bruise-cruise
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BKFC 99 SHEFFIELD BONNER vs FRANCO
-DTSTART;TZID=America/New_York:20270213T140000
-DTEND;TZID=America/New_York:20270213T180000
+DTSTART;TZID=America/New_York:20270213T150000
+DTEND;TZID=America/New_York:20270213T190000
 UID:bkfc-99-sheffield-bonner-vs-franco@bkfc-calendar
-DESCRIPTION:Start Times:\n  ET: 2:00 PM EST\n  CT: 1:00 PM CST\n  MT: 12:0
- 0 PM MST\n  PT: 11:00 AM PST\n\nHow to Watch: BKFC+ -- https://watch.bkfc.
- com/\nEvent Info: https://www.bkfc.com/events/bkfc-99-sheffield-bonner-vs-
- franco\n\nSource: https://www.bkfc.com
+DESCRIPTION:Start Times:\n  ET: 3:00 PM EST\n  CT: 2:00 PM CST\n  MT: 1:00
+  PM MST\n  PT: 12:00 PM PST\n\nHow to Watch: BKFC+ -- https://watch.bkfc.c
+ om/\nEvent Info: https://www.bkfc.com/events/bkfc-99-sheffield-bonner-vs-f
+ ranco\n\nSource: https://www.bkfc.com
 LOCATION:UTILITA ARENA - SHEFFIELD\, UK
 URL:https://www.bkfc.com/events/bkfc-99-sheffield-bonner-vs-franco
 END:VEVENT
